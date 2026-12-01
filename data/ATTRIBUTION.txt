@@ -1,0 +1,8 @@
+Czerniak, J. (2003). Acute Inflammations [Dataset]. UCI Machine Learning Repository.
+https://doi.org/10.24432/C5V59S
+Source: https://archive.ics.uci.edu/dataset/184/acute+inflammations
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+diagnosis.data and diagnosis.names are distributed unchanged. Training removes duplicate
+feature vectors, converts temperatures and binary fields to numbers, and performs a train/test split.
+Russian field and label translations are supplied with this prototype.
